@@ -1,8 +1,8 @@
-# Market Prediction Lab 📈
+# Market Prediction Lab 
 
 A collection of quantitative analysis notebooks exploring different approaches to financial forecasting, from classical statistics to modern machine learning. This project compares how different models handle the volatility of Stocks (AAPL) and Crypto (BTC).
 
-## 📂 Project Structure
+## Project Structure
 
 ### 1. `time_series_analysis.ipynb` (Statistical Approach)
 **Goal:** Rigorous forecasting of stock prices using **ARIMA**.
@@ -27,7 +27,7 @@ A collection of quantitative analysis notebooks exploring different approaches t
     *   **Bollinger Bands** for volatility breakouts.
 *   **Validation Strategy:** One-Step-Ahead Walk-Forward Validation to prevent error accumulation (drift) and simulate a daily trading strategy.
 
-## 🛠️ Dependencies
+## Dependencies
 
 To run these notebooks, you will need the following Python libraries:
 
@@ -35,7 +35,7 @@ To run these notebooks, you will need the following Python libraries:
 pip install pandas numpy matplotlib seaborn yfinance scikit-learn statsmodels xgboost
 ```
 
-## 🚀 Usage
+## Usage
 
 1.  Clone the repository:
     ```bash
